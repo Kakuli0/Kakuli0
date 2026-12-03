@@ -121,13 +121,18 @@ My personal portfolio, showcasing my background, technical skills and developmen
 
 <!-- ================= GITHUB STATS ================= -->
 
+
+
 <h2 align="center">04 / GITHUB ANALYTICS · ESTADÍSTICAS</h2>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kakuli0&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kakuli0&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<a href="https://github.com/Kakuli0">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Kakuli0&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+</a>
+<a href="https://github.com/Kakuli0">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kakuli0&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</a>
 
 <br/><br/>
 
